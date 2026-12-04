@@ -33,12 +33,12 @@
     "prepare": "lefthook install"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.0",
+    "@playwright/test": "^1.65.1",
     "@tilr-dev/plugin": "^0.2.0",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "cordis": "npm:@deepseek-ai/cordis@4.0.1",
     "esbuild": "^0.28.2",
-    "lefthook": "^2.2.2",
+    "lefthook": "^2.2.4",
     "oxlint": "^1.88.0",
     "oxlint-tsgolint": "^7.0.2004",
     "typescript": "~7.0.2"
